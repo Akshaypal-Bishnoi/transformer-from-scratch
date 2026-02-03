@@ -1,0 +1,29 @@
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+
+# ===== PyTorch / ML =====
+*.pt
+*.pth
+runs/
+checkpoints/
+weights/
+cfilt/
+
+# ===== Tokenizers =====
+tokenizer_*.json
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== OS / Editor =====
+.DS_Store
+.vscode/
+.idea/
+
+# ===== Logs =====
+*.log
